@@ -1,27 +1,37 @@
-# Customer Churn Prediction Project
-
-Predicts which bank customers are likely to leave (`Exited = 1`).
-
-## Project flow (run in this order)
-1. `01_Data_Ingestion_Cleaning.ipynb`: SQL (SQLite), cleaning, feature binning.
-2. `02_Churn_EDA.ipynb`: EDA, groupby/pivot, statistics, K-Means segments.
-3. `03_Model_Building_Basics.ipynb`: preprocessing, LogReg, Naive Bayes, KNN, Decision Tree, pipelines.
-4. `04_Churn_Model.ipynb`: model comparison, tuning, ensembles, threshold, export.
-5. `05_ANN_Model.ipynb`: neural network, Adam vs SGD.
-6. `06_Prediction.ipynb`: single and batch scoring.
-
-## App
+# Customer Churn Prediction & Analytics
+A machine learning and deep learning project that predicts whether a bank customer is likely to leave the bank using customer demographics, account details, and financial information.
+## Live Application
+[Launch ChurnSight – Streamlit App](https://churnsight-harshkapoor.streamlit.app/)
+## Annotated Jupyter Notebooks
+The project includes six notebooks with step-by-step explanations, code, data analysis, and model development.
+1. [01 - Data Ingestion & Cleaning](01_Data_Ingestion_Cleaning.ipynb)
+2. [02 - Churn Exploratory Data Analysis](02_Churn_EDA.ipynb)
+3. [03 - Model Building Basics](03_Model_Building_Basics.ipynb)
+4. [04 - Churn Model & Evaluation](04_Churn_Model.ipynb)
+5. [05 - Artificial Neural Network Model](05_ANN_Model.ipynb)
+6. [06 - Customer Churn Prediction](06_Prediction.ipynb)
+## Project Workflow
+1. Data Ingestion and SQLite Database
+2. Data Cleaning and Feature Engineering
+3. Exploratory Data Analysis
+4. Customer Segmentation using K-Means
+5. Machine Learning Model Training
+6. Hyperparameter Tuning and Ensemble Learning
+7. Artificial Neural Network
+8. Single and Batch Customer Predictions
+## Model Performance
+- Selected Model: Stacking Ensemble
+- Test ROC-AUC: 0.869
+- ANN ROC-AUC: 0.849
+The Stacking Ensemble achieved the best ROC-AUC score among the evaluated models.
+## Run Streamlit App Locally
     cd streamlit_app
     pip install -r requirements.txt
     streamlit run Home.py
-
-## Result
-Selected model: Stacking Ensemble, test ROC-AUC 0.869 (ANN: 0.849).
-
+## Technologies
+Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, Matplotlib, Seaborn, SQLite, Streamlit.
 ## Notes
-- `scikit-learn` is pinned to 1.9.1 because the saved model was made with it.
-- The model comparison notebook keeps its earlier saved outputs.
-
-## Live Demo
-[Launch ChurnSight](https://churnsight-harshkapoor.streamlit.app/)
-
+- Scikit-learn is pinned to version 1.9.1 because the saved model was created using this version.
+- The model comparison notebook retains its earlier saved outputs.
+## Disclaimer
+This project is intended for educational and research purposes. Predictions are estimates and should not be considered financial or banking advice.
